@@ -1,0 +1,13 @@
+======================================================================
+E8  The cost model on the 4-cycle query
+======================================================================
+  IN = 4000 edges for every point, so AGM = IN^2 = 16,000,000
+        OUT    AGM/OUT   measured  predicted   ratio   est err
+      26584      601.9     9705.4     9629.9   1.008     0.78%
+      59708      268.0     3830.0     4287.5   0.893    11.95%
+     113578      140.9     2168.4     2254.0   0.962     3.95%
+     203186       78.7     1231.7     1259.9   0.978     2.29%
+
+  rho* = 2.00 (2 for the 4-cycle), prodE = 16 (16)
+     saved results/e8_four_cycle.csv
+     saved results/e8_four_cycle.png

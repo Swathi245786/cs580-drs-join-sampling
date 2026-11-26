@@ -1,0 +1,37 @@
+
+========================================================================
+PART A  Preprocessing costs
+========================================================================
+  fractional edge cover LP (triangle, query-only): 0.36 ms
+
+  dataset                       IN  index build (s)   index memory (MB)
+  synthetic IN=2000          2,000           0.0007                 0.6
+  synthetic IN=8000          8,000           0.0017                 2.4
+  synthetic IN=32000        32,000           0.0066                 9.3
+  soc-Epinions1.txt        508,837           0.2876               137.7
+  wiki-Vote.txt            103,689           0.0307                25.5
+     saved results/e9_preprocessing.csv
+
+========================================================================
+PART B  Estimating OUT: exact vs DRS, median of 5 runs
+========================================================================
+       IN        OUT    exact (s)   DRS estimate (s)
+    1,000      1,865      0.00013             0.3224
+    2,000      6,283      0.00038             0.2683
+    4,000     21,252      0.00105             0.2201
+    8,000     69,085      0.00277             0.2047
+   16,000    207,924      0.00747             0.1819
+     saved results/e10a_estimate_timing.csv
+
+========================================================================
+PART C  Drawing 100 samples: materialise vs DRS, median of 5 runs
+========================================================================
+       IN        OUT   materialise (s)    DRS (s)   output MB   index MB
+    2,000      6,283            0.0005     0.0296         0.5        0.6
+    4,000     21,252            0.0013     0.0199         1.8        0.8
+    8,000     69,085            0.0036     0.0204         5.7        2.4
+   16,000    207,924            0.0099     0.0181        17.7        3.0
+   32,000    620,990            0.0315     0.0182        52.1        9.3
+     saved results/e10b_sampling_timing.csv
+
+Done. These numbers replace the single-run timings in E5a and E5b.

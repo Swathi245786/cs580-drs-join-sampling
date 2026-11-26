@@ -1,0 +1,6 @@
+dataset,IN,index_build_seconds,index_memory_MB,lp_milliseconds
+synthetic IN=2000,2000,0.0007,0.6,0.36
+synthetic IN=8000,8000,0.0017,2.4,0.36
+synthetic IN=32000,32000,0.0066,9.3,0.36
+soc-Epinions1.txt,508837,0.2876,137.7,0.36
+wiki-Vote.txt,103689,0.0307,25.5,0.36
